@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shree Krupa Jwellers | Premium Jewellery Collection</title>
+  <meta
+    name="description"
+    content="Shree Krupa Jwellers - Premium gold, bridal, diamond and silver jewellery collections with elegant design and trusted service."
+  />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #070707;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: auto;
+    }
+
+    .gold {
+      color: #d4af37;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #d4af37, #f7d777);
+      color: #111;
+      box-shadow: 0 10px 30px rgba(212, 175, 55, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.04);
+      color: #fff;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.08);
+    }
+
+    .topbar {
+      background: linear-gradient(90deg, #151515, #0c0c0c);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      color: #f3d98c;
+      font-size: 14px;
+      text-align: center;
+      padding: 10px 12px;
+      letter-spacing: 0.3px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(7, 7, 7, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .navbar {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 11px;
+      color: rgba(255,255,255,0.65);
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      color: rgba(255,255,255,0.82);
+      font-size: 15px;
+    }
+
+    .nav-links a:hover {
+      color: #d4af37;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.74)),
+        url("https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at top left, rgba(212, 175, 55, 0.16), transparent 35%),
+        radial-gradient(circle at bottom right, rgba(212, 175, 55, 0.12), transparent 32%);
+    }
+
+    .hero-wrap {
+      position: relative;
+      min-height: 88vh;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: 40px;
+      padding: 80px 0;
+    }
+
+    .hero-text h1 {
+      font-size: 64px;
+      line-height: 1.05;
+      margin-bottom: 20px;
+      max-width: 700px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      color: rgba(255,255,255,0.82);
+      max-width: 620px;
+      margin-bottom: 28px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .badge {
+      padding: 10px 15px;
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      background: rgba(212, 175, 55, 0.08);
+      color: #f4d77d;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .stat-box {
+      border: 1px solid rgba(255,255,255,0.09);
+      background: rgba(255,255,255,0.05);
+      border-radius: 20px;
+      padding: 18px;
+    }
+
+    .stat-box h3 {
+      font-size: 26px;
+      color: #f0cd65;
+      margin-bottom: 4px;
+    }
+
+    .stat-box p {
+      font-size: 13px;
+      color: rgba(255,255,255,0.72);
+    }
+
+    .hero-card {
+      justify-self: end;
+      width: 100%;
+      max-width: 430px;
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 28px;
+      overflow: hidden;
+      background: rgba(255,255,255,0.04);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    }
+
+    .hero-card img {
+      height: 530px;
+      object-fit: cover;
+    }
+
+    .hero-card-content {
+      padding: 22px;
+    }
+
+    .hero-card-content h3 {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .hero-card-content p {
+      color: rgba(255,255,255,0.74);
+      font-size: 15px;
+    }
+
+    section {
+      padding: 90px 0;
+    }
+
+    .section-tag {
+      color: #f4d77d;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: 42px;
+      margin-bottom: 16px;
+    }
+
+    .section-desc {
+      max-width: 760px;
+      color: rgba(255,255,255,0.74);
+      margin-bottom: 40px;
+      font-size: 17px;
+    }
+
+    .about-grid,
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .about-card,
+    .contact-card,
+    .trust-card,
+    .category-card,
+    .gallery-card,
+    .feature-card {
+      border: 1px solid rgba(255,255,255,0.08);
+      background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.03));
+      border-radius: 24px;
+      overflow: hidden;
+    }
+
+    .about-card img,
+    .contact-card img {
+      height: 100%;
+      min-height: 420px;
+      object-fit: cover;
+    }
+
+    .about-content,
+    .contact-content {
+      padding: 34px;
+    }
+
+    .about-content p,
+    .contact-content p {
+      color: rgba(255,255,255,0.76);
+      margin-bottom: 16px;
+      font-size: 16px;
+    }
+
+    .points {
+      display: grid;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .point {
+      padding: 16px 18px;
+      border-radius: 18px;
+      border: 1px solid rgba(212, 175, 55, 0.12);
+      background: rgba(212, 175, 55, 0.05);
+      color: #f2f2f2;
+      font-size: 15px;
+    }
+
+    .categories-grid,
+    .trust-grid,
+    .gallery-grid,
+    .features-grid {
+      display: grid;
+      gap: 22px;
+    }
+
+    .categories-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .trust-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .gallery-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .features-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .category-card img,
+    .gallery-card img {
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .category-content,
+    .feature-content {
+      padding: 22px;
+    }
+
+    .category-content h3,
+    .feature-content h3,
+    .trust-card h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .category-content p,
+    .feature-content p,
+    .trust-card p {
+      font-size: 15px;
+      color: rgba(255,255,255,0.74);
+    }
+
+    .trust-card {
+      padding: 26px;
+    }
+
+    .gallery-card {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gallery-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.4), transparent 45%);
+      pointer-events: none;
+    }
+
+    .cta {
+      background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.75)),
+        url("https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=1400&q=80") center/cover no-repeat;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .cta-box {
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .cta-box h2 {
+      font-size: 48px;
+      margin-bottom: 14px;
+    }
+
+    .cta-box p {
+      color: rgba(255,255,255,0.78);
+      font-size: 17px;
+      margin-bottom: 28px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 14px;
+      margin: 22px 0 26px;
+    }
+
+    .contact-item {
+      padding: 15px 18px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.06);
+      color: rgba(255,255,255,0.85);
+    }
+
+    footer {
+      padding: 28px 0;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      background: #050505;
+    }
+
+    .footer-wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      color: rgba(255,255,255,0.66);
+      font-size: 14px;
+    }
+
+    @media (max-width: 1100px) {
+      .hero-wrap,
+      .about-grid,
+      .contact-grid,
+      .categories-grid,
+      .trust-grid,
+      .gallery-grid,
+      .features-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero-text h1 {
+        font-size: 52px;
+      }
+
+      .hero-card {
+        justify-self: stretch;
+        max-width: 100%;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .navbar {
+        flex-direction: column;
+        padding: 18px 0;
+      }
+
+      .nav-links {
+        justify-content: center;
+      }
+
+      .hero-wrap,
+      .about-grid,
+      .contact-grid,
+      .categories-grid,
+      .trust-grid,
+      .gallery-grid,
+      .features-grid,
+      .hero-stats {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        background-position: center;
+      }
+
+      .hero-wrap {
+        min-height: auto;
+        padding: 60px 0;
+      }
+
+      .hero-text h1 {
+        font-size: 40px;
+      }
+
+      .section-title {
+        font-size: 32px;
+      }
+
+      .cta-box h2 {
+        font-size: 34px;
+      }
+
+      .hero-card img,
+      .about-card img,
+      .contact-card img,
+      .category-card img,
+      .gallery-card img {
+        height: 260px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    Welcome to <strong>Shree Krupa Jwellers</strong> — Premium Gold, Bridal, Diamond & Silver Collection
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <div class="brand">
+        <span class="gold">Shree Krupa</span> Jwellers
+        <small>Elegant Jewellery Destination</small>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#collections">Collections</a>
+        <a href="#whyus">Why Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero-wrap">
+      <div class="hero-text">
+        <div class="hero-badges">
+          <span class="badge">Premium Jewellery</span>
+          <span class="badge">Trusted Quality</span>
+          <span class="badge">Elegant Designs</span>
+        </div>
+
+        <h1>
+          Shine with <span class="gold">Grace</span><br />
+          Wear with <span class="gold">Pride</span>
+        </h1>
+
+        <p>
+          Shree Krupa Jwellers मध्ये तुम्हाला मिळेल elegant gold, bridal,
+          diamond आणि silver jewellery collection — traditional touch आणि modern
+          luxury feel सोबत.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#collections" class="btn btn-primary">Explore Collection</a>
+          <a href="#contact" class="btn btn-secondary">Enquiry Now</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-box">
+            <h3>Premium</h3>
+            <p>Luxury design feel for every special occasion</p>
+          </div>
+          <div class="stat-box">
+            <h3>Trusted</h3>
+            <p>विश्वास, quality आणि elegant presentation</p>
+          </div>
+          <div class="stat-box">
+            <h3>Elegant</h3>
+            <p>Traditional + modern style perfectly balanced</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=80" alt="Premium Jewellery Model" />
+        <div class="hero-card-content">
+          <h3>Exclusive Bridal & Gold Range</h3>
+          <p>
+            Special moments साठी classy, rich आणि memorable jewellery collection.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-card">
+        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1200&q=80" alt="Luxury Jewellery Display" />
+      </div>
+
+      <div class="about-content about-card">
+        <p class="section-tag">About Shree Krupa Jwellers</p>
+        <h2 class="section-title">विश्वास, सौंदर्य आणि Premium Finish</h2>
+        <p>
+          Shree Krupa Jwellers हे फक्त jewellery shop नाही, तर style, trust आणि
+          celebration यांचं सुंदर combination आहे.
+        </p>
+        <p>
+          आमच्याकडे bridal sets पासून daily wear jewellery पर्यंत elegant options
+          उपलब्ध आहेत. प्रत्येक design मध्ये rich look, graceful finish आणि
+          premium feel ठेवला जातो.
+        </p>
+
+        <div class="points">
+          <div class="point">• Gold, Silver, Diamond आणि Bridal Collection available</div>
+          <div class="point">• Modern style + traditional beauty</div>
+          <div class="point">• Special occasion साठी premium selection</div>
+          <div class="point">• Elegant service with trusted experience</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="collections">
+    <div class="container">
+      <p class="section-tag">Our Collections</p>
+      <h2 class="section-title">Jewellery That Looks Royal & Feels Premium</h2>
+      <p class="section-desc">
+        प्रत्येक collection मध्ये classy visual feel, occasion-based style आणि rich finishing
+        यावर focus केला आहे.
+      </p>
+
+      <div class="categories-grid">
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1200&q=80" alt="Gold Collection" />
+          <div class="category-content">
+            <h3>Gold Collection</h3>
+            <p>
+              Elegant necklaces, bangles, rings आणि premium gold designs for every celebration.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1603974372039-adc49044b6bd?auto=format&fit=crop&w=1200&q=80" alt="Bridal Collection" />
+          <div class="category-content">
+            <h3>Bridal Collection</h3>
+            <p>
+              लग्नासाठी royal touch असलेले bridal sets, heavy designs आणि graceful look.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1200&q=80" alt="Diamond Collection" />
+          <div class="category-content">
+            <h3>Diamond Collection</h3>
+            <p>
+              Minimal luxury पसंत करणाऱ्यांसाठी stylish, classy आणि elegant diamond pieces.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?auto=format&fit=crop&w=1200&q=80" alt="Silver Collection" />
+          <div class="category-content">
+            <h3>Silver Collection</h3>
+            <p>
+              Daily wear पासून gifting पर्यंत सुंदर, stylish आणि affordable silver options.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1627293509201-cd0c7800430f?auto=format&fit=crop&w=1200&q=80" alt="Rings and Earrings" />
+          <div class="category-content">
+            <h3>Rings & Earrings</h3>
+            <p>
+              Small pieces पण rich impact — modern styling आणि premium finishing सोबत.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1200&q=80" alt="Custom Jewellery Orders" />
+          <div class="category-content">
+            <h3>Custom Orders</h3>
+            <p>
+              तुमच्या पसंतीनुसार design selection आणि special order support available.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="whyus">
+    <div class="container">
+      <p class="section-tag">Why Choose Us</p>
+      <h2 class="section-title">Why Shree Krupa Jwellers Stands Out</h2>
+      <p class="section-desc">
+        Premium website सारखंच premium store perception तयार करणारे strong trust points.
+      </p>
+
+      <div class="trust-grid">
+        <div class="trust-card">
+          <h3>Trusted Service</h3>
+          <p>ग्राहकांसाठी विश्वासार्ह service आणि comfortable buying experience.</p>
+        </div>
+
+        <div class="trust-card">
+          <h3>Elegant Designs</h3>
+          <p>Traditional आणि modern jewellery designs यांचा सुंदर balance.</p>
+        </div>
+
+        <div class="trust-card">
+          <h3>Special Occasion Focus</h3>
+          <p>Wedding, gifting, festivals आणि daily elegance साठी curated options.</p>
+        </div>
+
+        <div class="trust-card">
+          <h3>Premium Presentation</h3>
+          <p>Brand value वाढवणारा classy look, visuals आणि store feel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container cta-box">
+      <p class="section-tag">Special Enquiry</p>
+      <h2>Looking for a perfect jewellery piece?</h2>
+      <p>
+        Bridal set असो, gifting jewellery असो किंवा elegant daily wear —
+        Shree Krupa Jwellers तुमच्यासाठी premium choice आहे.
+      </p>
+      <a href="#contact" class="btn btn-primary">Contact Us Today</a>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <p class="section-tag">Gallery</p>
+      <h2 class="section-title">Luxury Visual Showcase</h2>
+      <p class="section-desc">
+        Brand ला rich feel देण्यासाठी stylish jewellery visuals खूप important असतात.
+      </p>
+
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1200&q=80" alt="Jewellery Gallery Image 1" />
+        </div>
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=1200&q=80" alt="Jewellery Gallery Image 2" />
+        </div>
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1589128777073-263566ae5e4d?auto=format&fit=crop&w=1200&q=80" alt="Jewellery Gallery Image 3" />
+        </div>
+        <div class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1611107683227-e9060eccd846?auto=format&fit=crop&w=1200&q=80" alt="Jewellery Gallery Image 4" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <p class="section-tag">Premium Experience</p>
+      <h2 class="section-title">What You Can Expect</h2>
+      <p class="section-desc">
+        Website वरूनच customer ला brand premium आहे हे feel झालं पाहिजे — हाच main game आहे.
+      </p>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-content">
+            <h3>Luxury Feel</h3>
+            <p>
+              Black + gold styling मुळे website expensive आणि memorable दिसते.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-content">
+            <h3>Marathi + English Content</h3>
+            <p>
+              Local audience आणि modern buyers दोघांसाठी readable आणि smart presentation.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-content">
+            <h3>Client Impress Ready</h3>
+            <p>
+              Demo दाखवून enquiry आणि closing chance वाढवण्यासाठी perfect layout.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container contact-grid">
+      <div class="contact-content contact-card">
+        <p class="section-tag">Contact Us</p>
+        <h2 class="section-title">Visit Shree Krupa Jwellers</h2>
+        <p>
+          Premium jewellery collection बद्दल enquiry करायची असेल तर आमच्याशी आजच संपर्क करा.
+        </p>
+
+        <div class="contact-list">
+          <div class="contact-item"><strong>Shop Name:</strong> Shree Krupa Jwellers</div>
+          <div class="contact-item"><strong>Mobile / WhatsApp:</strong> +91 98765 43210</div>
+          <div class="contact-item"><strong>Address:</strong> Your Shop Address Here, Pune, Maharashtra</div>
+          <div class="contact-item"><strong>Timing:</strong> Mon - Sat | 10:00 AM to 8:30 PM</div>
+        </div>
+
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="https://wa.me/919876543210" target="_blank">WhatsApp Now</a>
+          <a class="btn btn-secondary" href="tel:+919876543210">Call Now</a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=1200&q=80" alt="Premium Jewellery Contact Visual" />
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-wrap">
+      <p>© 2026 Shree Krupa Jwellers. All Rights Reserved.</p>
+      <p>Designed for premium brand presence.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
